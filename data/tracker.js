@@ -98,7 +98,7 @@ window.TRACKER_DATA = {
     "New York University",
     "Langone"
    ],
-   "photoChecked": "2026-11-12",
+   "photoChecked": "2026-12-13",
    "photoRules": 2
   },
   {
@@ -117,7 +117,7 @@ window.TRACKER_DATA = {
     "McGovern",
     "HHMI"
    ],
-   "photoChecked": "2026-11-12",
+   "photoChecked": "2026-12-13",
    "photoRules": 2
   },
   {
@@ -158,7 +158,7 @@ window.TRACKER_DATA = {
     "Janelia",
     "HHMI"
    ],
-   "photoChecked": "2026-11-12",
+   "photoChecked": "2026-12-13",
    "photoRules": 2
   },
   {
@@ -177,7 +177,7 @@ window.TRACKER_DATA = {
     "JHU",
     "Rosetta"
    ],
-   "photoChecked": "2026-11-12",
+   "photoChecked": "2026-12-13",
    "photoRules": 2
   },
   {
@@ -193,7 +193,7 @@ window.TRACKER_DATA = {
     "Tokyo",
     "PeptiDream"
    ],
-   "photoChecked": "2026-11-12",
+   "photoChecked": "2026-12-13",
    "photoRules": 2
   },
   {
@@ -208,7 +208,7 @@ window.TRACKER_DATA = {
    "context": [
     "Nagoya"
    ],
-   "photoChecked": "2026-11-12",
+   "photoChecked": "2026-12-13",
    "photoRules": 2
   },
   {
@@ -227,7 +227,7 @@ window.TRACKER_DATA = {
     "ISTA",
     "Institute of Science and Technology"
    ],
-   "photoChecked": "2026-11-12",
+   "photoChecked": "2026-12-13",
    "photoRules": 2
   },
   {
@@ -246,7 +246,7 @@ window.TRACKER_DATA = {
    "lastChecked": "2026-11-12T03:16:49Z",
    "lastCheckHits": 1,
    "lastCheckErrors": 0,
-   "photoChecked": "2026-11-12",
+   "photoChecked": "2026-12-13",
    "photoRules": 2
   },
   {
@@ -265,7 +265,7 @@ window.TRACKER_DATA = {
    "lastChecked": "2026-11-12T05:00:02Z",
    "lastCheckHits": 1,
    "lastCheckErrors": 0,
-   "photoChecked": "2026-11-12",
+   "photoChecked": "2026-12-13",
    "photoRules": 2
   },
   {
@@ -283,7 +283,7 @@ window.TRACKER_DATA = {
    "lastChecked": "2026-11-12T22:30:17Z",
    "lastCheckHits": 1,
    "lastCheckErrors": 0,
-   "photoChecked": "2026-11-12",
+   "photoChecked": "2026-12-13",
    "photoRules": 2
   },
   {
@@ -1097,7 +1097,7 @@ window.TRACKER_DATA = {
      ]
     }
    },
-   "lastChecked": "2026-12-06T21:44:07Z",
+   "lastChecked": "2026-12-13T21:59:11Z",
    "lastCheckHits": 0,
    "lastCheckErrors": []
   },
@@ -1124,7 +1124,7 @@ window.TRACKER_DATA = {
      ]
     }
    },
-   "lastChecked": "2026-12-06T21:44:07Z",
+   "lastChecked": "2026-12-13T21:59:11Z",
    "lastCheckHits": 0,
    "lastCheckErrors": []
   }
